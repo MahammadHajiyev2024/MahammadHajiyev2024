@@ -49,7 +49,7 @@ I'm a Data Analyst who works directly with campus departments to understand thei
 
 ## 🏆 Certifications
 
-<a href="YOUR_CREDENTIAL_LINK_HERE"><img src="https://img.shields.io/badge/Microsoft%20Certified-Power%20BI%20Data%20Analyst%20Associate-F2C811?style=for-the-badge&labelColor=0078D4" alt="Power BI Data Analyst Associate" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MahammadHajiyev-8128/A379D7AB08D781A1?sharingId=5D2D25B17CDFBEA0"><img src="https://img.shields.io/badge/Microsoft%20Certified-Power%20BI%20Data%20Analyst%20Associate-F2C811?style=for-the-badge&labelColor=0078D4" alt="Power BI Data Analyst Associate" /></a>
 
 ---
 
