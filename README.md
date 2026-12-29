@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:006747&height=200&section=header&text=Mahammad%20Hajiyev&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20Engineer&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:006747&height=200&section=header&text=Mahammad%20Hajiyev&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20Engineer&descSize=18&descAlignY=60" width="100%" alt="Mahammad Hajiyev, Data Analytics Engineer" />
 
 <p>
   <a href="https://www.linkedin.com/in/mahammad-hajiyev-75347513b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -19,7 +19,7 @@ I'm a Data Analyst who works directly with campus departments to understand thei
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [ERP Data Lakehouse Pipeline](https://github.com/MahammadHajiyev2024/erp-analytics-pipeline)
 
@@ -31,36 +31,28 @@ An end-to-end ELT pipeline for a fictional UK retailer. Python extractors pull d
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logoColor=black)
 
+### [Real-Time Cart Abandonment Pipeline](https://github.com/MahammadHajiyev2024/kafka-spark-cart-abandonment)
+
+A streaming pipeline that detects abandoned shopping carts in simulated e-commerce traffic. Kafka carries the click events, and Spark Structured Streaming groups them into sessions, flags abandoned carts, and sends an alert for each one. Results land in bronze, silver, and gold Delta Lake tables, a Streamlit dashboard shows conversion and abandonment, and Prometheus and Grafana monitor the jobs. Stopping jobs in the middle of a batch lost or duplicated no events.
+
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
 ---
 
 ## 🛠️ Tech Stack
 
-#### 💻 Programming and Querying
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
-
-#### 📈 BI and Reporting
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![WebFOCUS](https://img.shields.io/badge/WebFOCUS-1F4E79?style=for-the-badge&logoColor=white)
-![Workday Reporting](https://img.shields.io/badge/Workday%20Reporting-0875E1?style=for-the-badge&logoColor=white)
-
-#### ⚙️ Data Engineering and Streaming
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-#### ☁️ Cloud
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-#### 🏢 Enterprise Systems
-![Workday](https://img.shields.io/badge/Workday-F38B00?style=for-the-badge&logoColor=white)
-![Ellucian Banner](https://img.shields.io/badge/Ellucian%20Banner-5B2C83?style=for-the-badge&logoColor=white)
+| Area | Tools |
+| :--- | :--- |
+| **💻 Programming and Querying** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logoColor=white) |
+| **📈 BI and Reporting** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logoColor=black) ![Workday Reporting](https://img.shields.io/badge/Workday%20Reporting-0875E1?style=flat&logoColor=white) ![WebFOCUS](https://img.shields.io/badge/WebFOCUS-1F4E79?style=flat&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) |
+| **⚙️ Data Engineering and Streaming** | ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) |
+| **☁️ Cloud and Platforms** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logoColor=white) |
+| **🏢 Enterprise Systems** | ![Workday](https://img.shields.io/badge/Workday-F38B00?style=flat&logoColor=white) ![Ellucian Banner](https://img.shields.io/badge/Ellucian%20Banner-5B2C83?style=flat&logoColor=white) |
 
 ---
 
@@ -68,7 +60,4 @@ An end-to-end ELT pipeline for a fictional UK retailer. Python extractors pull d
 
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/MahammadHajiyev-8128/A379D7AB08D781A1?sharingId=5D2D25B17CDFBEA0"><img src="https://img.shields.io/badge/Microsoft%20Certified-Power%20BI%20Data%20Analyst%20Associate-F2C811?style=for-the-badge&labelColor=0078D4" alt="Power BI Data Analyst Associate" /></a>
 
----
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006747,100:0B3D2E&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:006747,100:0B3D2E&height=100&section=footer" width="100%" alt="" />
